@@ -351,7 +351,7 @@ function getLastUserTime(messages) {
       if (parsed) return parsed;
     }
   }
-  return null;
+  return new Date();
 }
 
 function stripPosition(messages) {
